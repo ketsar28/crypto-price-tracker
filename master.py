@@ -230,7 +230,7 @@ st.divider()
 
 # --- Sidebar Setup ---
 with st.sidebar:
-    st.image('logo.jpg', width='stretch')
+    st.image('logo.jpg', use_container_width=True)
     st.header('⚙️ Konfigurasi')
     currency_price_unit = st.selectbox('Pilih Mata Uang:', ('USD', 'IDR', 'BTC', 'ETH'))
     
